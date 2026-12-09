@@ -1,0 +1,63 @@
+
+
+
+1. Bar Chart (5 Questions)
+1. Display total Sales by Region.
+2. Display total Profit by State.
+3. Display total Sales by Category.
+4. Identify the Top 10 Cities based on Sales.
+5. Display total Quantity sold by Sub-Category.
+2. Column Chart (5 Questions)
+1. Display total Sales by Segment.
+2. Display total Profit by Category.
+3. Display total Quantity by Ship Mode.
+4. Display total Sales by Ship Mode.
+5. Display the number of Orders by Region.
+3. Pie Chart (5 Questions)
+1. Show the percentage contribution of each Segment to total Sales.
+2. Show the percentage contribution of each Region to total Profit.
+3. Display the Sales distribution across Categories.
+4. Show the percentage of Orders by Ship Mode.
+5. Display the percentage contribution of each Category to total Quantity.
+4. Donut Chart (5 Questions)
+1. Display Sales distribution by Segment.
+2. Display Profit distribution by Region.
+3. Show the percentage of Sales by Ship Mode.
+4. Display Quantity distribution by Category.
+5. Show the percentage contribution of each Sub-Category to total Sales.
+5. Clustered Column Chart (5 Questions)
+1. Compare Sales across different Regions for each Category.
+2. Compare Profit across different Segments for each Category.
+3. Compare Sales across different Ship Modes for each Segment.
+4. Compare Quantity sold across Categories for each Region.
+5. Compare Sales across different Segments for each Region.
+6. Clustered Bar Chart (5 Questions)
+1. Compare Sales by Sub-Category across different Regions.
+2. Compare Profit by Category across different Segments.
+3. Compare Sales by Ship Mode across different Regions.
+4. Compare Quantity by Category across different Segments.
+5. Compare Profit by Sub-Category across different Regions.
+7. Line Chart (5 Questions)
+1. Display monthly Sales trends.
+2. Display monthly Profit trends.
+3. Display yearly Sales trends.
+4. Compare monthly Sales trends across different Regions.
+5. Display monthly Quantity trends.
+8. Area Chart (5 Questions)
+1. Display monthly Sales trends using an Area Chart.
+2. Display monthly Profit trends.
+3. Compare Sales trends across different Categories.
+4. Display yearly Sales trends across different Regions.
+5. Display monthly Quantity trends across different Segments.
+9. Ribbon Chart (5 Questions)
+1. Display the ranking of Categories based on Sales across different years.
+2. Display the ranking of Regions based on Sales across different years.
+3. Display the ranking of Segments based on Profit across different years.
+4. Display the ranking of Sub-Categories based on Sales across different years.
+5. Display the ranking of Ship Modes based on Sales across different years.
+10. Line and Stacked Column Chart (5 Questions)
+1. Display monthly Sales by Category using stacked columns and total Profit using a line.
+2. Display monthly Sales by Region using stacked columns and total Profit using a line.
+3. Display yearly Sales by Segment using stacked columns and total Profit using a line.
+4. Display monthly Quantity by Category using stacked columns and total Sales using a line.
+5. Display monthly Sales by Ship Mode using stacked columns and total Profit using a line.
