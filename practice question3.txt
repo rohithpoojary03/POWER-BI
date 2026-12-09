@@ -1,0 +1,40 @@
+1. Detecting Data Types
+Dataset: Superstore_Practice.xlsx
+1. Identify all columns with incorrect data types and correct them.
+2. Change OrderDate and ShipDate into Date format. Ensure Sales, Profit and Discount have appropriate numerical data types.
+3. Identify rows where Power Query cannot convert a value into the correct data type.
+
+2. Data Profiling
+Dataset: Superstore_Practice.xlsx
+1. Enable Column Quality and identify columns containing errors.
+2. Enable Column Profile and find the minimum, maximum and average Sales.
+3. Identify columns containing empty values and errors. What is the difference between them?
+
+3. Column Distribution
+Dataset: Superstore_Practice.xlsx
+1. Identify the column with the highest number of distinct values.
+2. Find the number of unique Cities and Categories.
+3. Identify the most frequently occurring SubCategory.
+
+4. Append Queries
+Datasets: Sales_2023.xlsx, Sales_2024.xlsx
+1. Append the 2023 and 2024 sales tables into one table.
+2. How many total records are available after appending?
+3. Append January, February and March sales into one consolidated table using the three monthly Excel files.
+Additional Challenge:
+Append Sales_South.xlsx and Sales_West.xlsx into a single regional sales table.
+
+5. Inner Join
+Datasets: Employees.xlsx, Departments.xlsx
+1. Perform an Inner Join using DepartmentID.
+2. Display EmployeeName and DepartmentName in the final table.
+3. How many employees have matching department records? Identify the excluded employees.
+
+6. Left Outer Join
+Datasets: Employees.xlsx, Departments.xlsx
+1. Perform a Left Outer Join using DepartmentID.
+2. Display all employees with their corresponding DepartmentName.
+3. Identify employees whose DepartmentName is NULL.
+7. Final Practical Challenge
+
+
