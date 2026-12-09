@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 power BI topic learnt is
 bar chart,
 column chart,
@@ -17,4 +18,25 @@ funnel chart,
 gauge chart,
 kpi visual,
 ki visual,
+=======
+power BI topic learnt is
+bar chart,
+column chart,
+pie chart,
+donut chart, 
+clustered column and bar chart,
+line chart,
+area chart,
+ribbon chart,
+line and stacked column chart,
+line and clustered column chart,
+scatter plot,
+bubble map visual,
+table chart,
+matrix visual,
+funnel chart,
+gauge chart,
+kpi visual,
+ki visual,
+>>>>>>> 6940fbaf68cf631ee503821a299f136dcc994d47
 decomposition

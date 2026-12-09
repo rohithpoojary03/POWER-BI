@@ -35,6 +35,6 @@ Datasets: Employees.xlsx, Departments.xlsx
 1. Perform a Left Outer Join using DepartmentID.
 2. Display all employees with their corresponding DepartmentName.
 3. Identify employees whose DepartmentName is NULL.
-7. Final Practical Challenge
+
 
 

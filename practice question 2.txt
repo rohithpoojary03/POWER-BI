@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 1. Line and Clustered Column Chart
 1. Display monthly Sales by Category using clustered columns and Total Profit using a line.
 2. Compare monthly Quantity by Segment using clustered columns and Total Sales using a line.
@@ -28,4 +29,36 @@ Note: These are useful for practising the funnel visual's stages, but your Super
 2. Analyse which factors influence higher Sales.
 10. Decomposition Tree
 1. Break down Total Sales by Region → Category → Sub-Category.
+=======
+1. Line and Clustered Column Chart
+1. Display monthly Sales by Category using clustered columns and Total Profit using a line.
+2. Compare monthly Quantity by Segment using clustered columns and Total Sales using a line.
+2. Scatter Plot
+1. Show the relationship between Sales and Profit.
+2. Show the relationship between Discount and Profit. Identify whether higher discounts are associated with lower profits.
+3. Bubble Map
+1. Display total Sales by State using bubbles.
+2. Display total Profit by City using bubbles.
+4. Table Visual
+1. Display Order ID, Customer Name, Category, Sales, Quantity and Profit.
+2. Display Product Name, Region, Sales and Profit. Sort by Sales from highest to lowest.
+5. Matrix Visual
+1. Display total Sales by Category (Rows) and Region (Columns).
+2. Display total Profit by Segment (Rows) and Category (Columns).
+6. Funnel Chart
+1. Display total Sales by Region.
+2. Display total Quantity by Category.
+Note: These are useful for practising the funnel visual's stages, but your Superstore dataset does not contain a natural sales-process sequence. A proper funnel analysis needs sequential stages.
+7. Gauge Chart
+1. Display total Sales against a target of 2,000,000.
+2. Display total Profit against a target of 200,000.
+8. KPI Visual
+1. Display monthly Sales performance and compare it with a target of 150,000.
+2. Display monthly Profit performance and compare it with a target of 20,000.
+9. Key Influencers (KI) Visual
+1. Analyse which factors influence higher Profit.
+2. Analyse which factors influence higher Sales.
+10. Decomposition Tree
+1. Break down Total Sales by Region → Category → Sub-Category.
+>>>>>>> 6940fbaf68cf631ee503821a299f136dcc994d47
 2. Break down Total Profit by Segment → Region → Category.
