@@ -1,0 +1,77 @@
+1. Right Outer Join
+Use the Employees and Departments tables.
+1. Merge Employees with Departments using Right Outer Join.
+2. Expand the DepartmentName column.
+3. Identify departments that do not have matching employees.
+4. How many rows are returned?
+2. Left Anti Join
+1. Merge Employees with Departments using Left Anti Join.
+2. Identify employees who do not have a matching department.
+3. Find their EmployeeID and EmployeeName.
+3. Right Anti Join
+1. Merge Employees with Departments using Right Anti Join.
+2. Identify departments that do not have matching employees.
+3. Find their DepartmentID and DepartmentName.
+4. Full Outer Join
+1. Merge Employees with Departments using Full Outer Join.
+2. Expand DepartmentName.
+3. Identify:
+   - Employees with matching departments.
+   - Employees without matching departments.
+   - Departments without matching employees.
+4. Compare the result with Inner Join.
+
+5. Group By
+Use Superstore_Practice.xlsx.
+1. Calculate total Sales for each City.
+2. Calculate total Quantity for each Category.
+3. Find the number of orders in each Region.
+4. Calculate average Sales for each SubCategory.
+5. Find the maximum Sales value for each Category.
+
+6. Pivot Column
+Use a sales table containing Category, Region and Sales.
+1. Pivot the Region column.
+2. Use Sales as the Values Column.
+3. Select Sum as the aggregation.
+4. Observe how the table changes.
+5. Try pivoting Category instead of Region.
+
+7. Unpivot Columns
+Use a table containing:
+Product	January	February	March
+Laptop	10000	12000	15000
+Mouse	2000	2500	3000
+Keyboard	3000	3500	4000
+
+
+1. Select January, February and March.
+2. Apply Unpivot Columns.
+3. Rename Attribute to Month.
+4. Rename Value to Sales.
+5. Identify the total number of rows after unpivoting.
+
+8. Transpose
+Use the same table from Question 7.
+1. Apply Transpose.
+2. Observe how rows become columns and columns become rows.
+3. Promote the first row as headers.
+4. Compare the original and transposed tables.
+
+9. Add Column
+Use Superstore_Practice.xlsx.
+1. Add a Custom Column named Total Amount.
+2. Calculate Sales × Quantity.
+3. Add an Index Column starting from 1.
+4. Add a Conditional Column:
+   - Sales greater than 5,000 → High Sales
+   - Sales less than or equal to 5,000 → Low Sales
+
+10. Transform Column
+Use Employees.xlsx.
+1. Convert EmployeeName to uppercase.
+2. Convert EmployeeName to lowercase.
+3. Capitalize each word in EmployeeName.
+4. Trim unnecessary spaces from EmployeeName.
+5. Clean the EmployeeName column.
+6. Extract the first three characters from EmployeeName.
