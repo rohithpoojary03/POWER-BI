@@ -1,0 +1,121 @@
+Part 1 – Basic DAX Functions
+Q1. YEAR() – Calculated Column
+
+Create a column to extract the year from OrderDate.
+
+Q2. FORMAT() – Calculated Column
+
+Display OrderDate in the format 15-Jan-2023.
+
+Q3. & – Calculated Column
+
+Combine CustomerName and City into one column, separated by a hyphen.
+
+Q4. LEFT() – Calculated Column
+
+Extract the first 3 characters from CustomerName.
+
+Q5. RIGHT() – Calculated Column
+
+Extract the last 3 characters from CustomerName.
+
+Q6. MID() – Calculated Column
+
+Extract 4 characters from CustomerName, starting from position 2.
+
+Q7. LEN() – Calculated Column
+
+Calculate the number of characters in each CustomerName.
+Part 2 – Aggregation Functions
+Q8. SUM() – Measure
+
+Calculate total sales.
+
+Q9. SUMX() – Measure
+
+Calculate total revenue by multiplying Quantity by UnitPrice for every row and then summing the results.
+Part 3 – Filter Context Functions
+Q10. CALCULATE() – Measure
+
+Calculate total sales for the West region only.
+
+Q11. ALL() – Measure
+
+Calculate total sales while ignoring the Region filter.
+
+Q12. ALLEXCEPT() – Measure
+
+Calculate total sales while retaining the Category filter and removing other filters from the SalesData table.
+
+Q13. ALLSELECTED() – Measure
+
+Calculate total sales across all selected regions while respecting the user's report selections.
+
+Q14. DIVIDE() – Measure
+
+Calculate the average sales per order using Total Sales divided by the distinct count of OrderID. Handle division by zero.
+
+Part 4 – Logical Functions
+Q15. AND() – Calculated Column
+
+Create a column that returns "High Value" when:
+- Sales is greater than 1,000.
+- Quantity is greater than 3.
+Otherwise, return "Normal".
+
+Q16. NOT() – Calculated Column
+
+Create a column that returns "Not Technology" when Category is not Technology. Otherwise, return "Technology".
+
+Q17. OR() – Calculated Column
+
+Return "Priority" when Region is either West or East. Otherwise, return "Normal".
+
+Q18. IF() – Calculated Column
+
+Create a Sales Status column:
+- Sales greater than 500 → "High Sales"
+- Otherwise → "Low Sales".
+Q19. SWITCH() – Calculated Column
+
+Create a Region Category column:
+- East → "Zone 1"
+- West → "Zone 2"
+- Central → "Zone 3"
+- South → "Zone 4"
+- Otherwise → "Unknown".
+
+Part 5 – Date Functions
+Q20. DATEDIFF() – Calculated Column
+
+Calculate the number of days between OrderDate and ShipDate.
+Part 6 – Time Intelligence
+For these questions, create a separate Date table and establish a relationship:
+
+Date[Date] → SalesData[OrderDate]
+
+Mark the Date table as a date table.
+
+Q21. TOTALMTD() – Measure
+
+Calculate Month-to-Date sales.
+
+Q22. TOTALYTD() – Measure
+
+Calculate Year-to-Date sales.
+
+Q23. TOTALQTD() – Measure
+
+Calculate Quarter-to-Date sales.
+
+Q24. SAMEPERIODLASTYEAR() – Measure
+
+Calculate sales for the same period in the previous year.
+
+Q25. SAMEPERIODLASTYEAR() + TOTALMTD() – Measure
+
+Calculate Month-to-Date sales for the equivalent period last year.
+
+Q26. SAMEPERIODLASTYEAR() + TOTALQTD() – Measure
+
+Calculate Quarter-to-Date sales for the equivalent period last year.
