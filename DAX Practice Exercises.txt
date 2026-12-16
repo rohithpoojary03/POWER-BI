@@ -54,71 +54,88 @@ Use SalesData[OrderDate].
 1. Calculate Total Sales ignoring the Region filter.
 2. Calculate Total Sales ignoring the Category filter.
 3. Calculate Total Sales ignoring all filters from SalesData.
+
 12. ALLEXCEPT()
 1. Calculate Total Sales while keeping only the Region filter.
 2. Calculate Total Sales while keeping only the Category filter.
 3. Calculate Total Sales while keeping only the Segment filter.
+
 13. ALLSELECTED()
 1. Calculate Total Sales across all selected Regions, ignoring individual visual row context.
 2. Calculate each Region's percentage contribution to the selected total sales.
 3. Calculate each Category's percentage contribution to the selected total sales.
+
 14. DIVIDE()
 1. Calculate Average Selling Price (Total Sales / Total Quantity).
 2. Calculate Discount Percentage (Total Discount Amount / Gross Sales).
 3. Calculate Sales per Order (Total Sales / Distinct Order Count).
+
 15. AND()
 1. Return TRUE when Quantity is greater than 4 AND Discount is greater than 0.10.
 2. Return TRUE when Category is Technology AND Region is South.
 3. Return TRUE when Sales is greater than 10,000 AND Quantity is greater than 5.
+
 16. NOT()
 1. Return TRUE when Region is NOT South.
 2. Return TRUE when Category is NOT Technology.
 3. Return TRUE when Discount is NOT equal to zero.
+
 17. OR()
 1. Return TRUE when Category is Technology OR Furniture.
 2. Return TRUE when Region is South OR West.
 3. Return TRUE when Quantity is greater than 6 OR Sales is greater than 15,000.
+
 18. IF()
 1. Classify Sales as High Value if Sales > 10,000; otherwise Standard.
 2. Classify Quantity as Bulk if Quantity >= 5; otherwise Regular.
 3. Classify Discount as Discounted if Discount > 0; otherwise No Discount.
+
 19. SWITCH()
 1. Classify Sales:
    - Below 1,000 = Low
    - 1,000–9,999 = Medium
    - 10,000 and above = High
+
 2. Assign the following labels:
    - South = S
    - West = W
    - Any other region = Other
+
 3. Classify Quantity:
    - 1–2 = Small
    - 3–5 = Medium
    - 6–8 = Large
+
 20. DATEDIFF()
 1. Calculate the number of days between OrderDate and ShipDate.
 2. Calculate the number of months between OrderDate and ShipDate.
 3. Calculate the number of years between the earliest and latest OrderDate.
+
 21. DATESMTD() – MTD
 1. Calculate Month-to-Date Sales.
 2. Calculate MTD Quantity.
 3. Calculate MTD Sales for each Region.
+
 22. DATESYTD() – YTD
 1. Calculate Year-to-Date Sales.
 2. Calculate YTD Quantity.
 3. Calculate YTD Sales for each Category.
+
 23. DATESQTD() – QTD
 1. Calculate Quarter-to-Date Sales.
 2. Calculate QTD Quantity.
 3. Calculate QTD Sales for each Region.
+
 24. SAMEPERIODLASTYEAR() – SPLY
 1. Calculate Sales for the same period last year.
 2. Calculate Quantity for the same period last year.
 3. Calculate Sales Growth compared with the same period last year.
+
 25. SPLY MTD
 1. Calculate MTD Sales for the same period last year.
 2. Calculate MTD Quantity for the same period last year.
 3. Compare current MTD Sales with SPLY MTD Sales.
+
 26. SPLY QTD
 1. Calculate QTD Sales for the same period last year.
 2. Calculate QTD Quantity for the same period last year.
