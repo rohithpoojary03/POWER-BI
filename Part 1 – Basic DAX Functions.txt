@@ -34,6 +34,7 @@ Calculate total sales.
 Q9. SUMX() – Measure
 
 Calculate total revenue by multiplying Quantity by UnitPrice for every row and then summing the results.
+
 Part 3 – Filter Context Functions
 Q10. CALCULATE() – Measure
 
